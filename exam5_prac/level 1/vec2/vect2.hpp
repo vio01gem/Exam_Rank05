@@ -1,0 +1,1 @@
+#ifndef VECT2_HPP
