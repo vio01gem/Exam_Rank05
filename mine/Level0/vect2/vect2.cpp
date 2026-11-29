@@ -2,22 +2,22 @@
 
 // ---------------- constructors, destructor, and getter ----------------
 
-vect2::vect2() : _x(0), _y(0) {}
+vect2::vect2() : x(0), y(0) {}
 
-vect2::vect2(int x, int y) : _x(x), _y(y) {}
+vect2::vect2(int x, int y) : x(x), y(y) {}
 
 vect2::vect2(const vect2 &copy)
 {
-	this->_x = copy._x;
-	this->_y = copy._y;
+	this->x = copy.x;
+	this->y = copy.y;
 }
 
 vect2	&vect2::operator=(const vect2 &copy)
 {
 	if (this != &copy)
 	{
-		this->_x = copy._x;
-		this->_y = copy._y;
+		this->x = copy.x;
+		this->y = copy.y;
 	}
 	return *this;
 }
@@ -30,15 +30,15 @@ vect2::~vect2() {}
 int	&vect2::operator[](int i)
 {
 	if (i == 0)
-		return this->_x;
-	return this->_y;
+		return this->x;
+	return this->y;
 }
 
 const int &vect2::operator[](int i) const
 {
 	if (i == 0)
-		return this->_x;
-	return this->_y;
+		return this->x;
+	return this->y;
 }
 
 // --------------------------------- [] ---------------------------------
@@ -48,8 +48,8 @@ const int &vect2::operator[](int i) const
 vect2	vect2::operator+(const vect2 &other) const
 {
 	vect2 result(*this);
-	result._x += other._x;
-	result._y += other._y;
+	result.x += other.x;
+	result.y += other.y;
 	return result;
 }
 
@@ -66,16 +66,16 @@ vect2	&vect2::operator+=(const vect2 &other)
 vect2	vect2::operator-() const
 {
 	vect2 result(*this);
-	result._x = -this->_x;
-	result._y = -this->_y;
+	result.x = -this->x;
+	result.y = -this->y;
 	return result;
 }
 
 vect2	vect2::operator-(const vect2 &other) const
 {
 	vect2 result(*this);
-	result._x -= other._x;
-	result._y -= other._y;
+	result.x -= other.x;
+	result.y -= other.y;
 	return result;
 }
 
@@ -92,16 +92,16 @@ vect2	&vect2::operator-=(const vect2 &other)
 vect2	vect2::operator*(int n) const
 {
 	vect2 result(*this);
-	result._x = this->_x * n;
-	result._y = this->_y * n;
+	result.x = this->x * n;
+	result.y = this->y * n;
 	return result;
 }
 
 vect2	vect2::operator*(const vect2 &other) const
 {
 	vect2 result(*this);
-	result._x = this->_x * other._x;
-	result._y = this->_y * other._y;
+	result.x = this->x * other.x;
+	result.y = this->y * other.y;
 	return result;
 }
 
@@ -154,7 +154,7 @@ vect2	vect2::operator--(int)  // x--
 
 bool	vect2::operator==(const vect2 &other) const
 {
-	if (_x == other._x && _y == other._y)
+	if (x == other.x && y == other.y)
 		return true;
 	return false;
 }

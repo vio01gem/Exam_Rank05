@@ -4,8 +4,8 @@
 class vect2
 {
 	private:
-		int _x;
-		int _y;
+		int x;
+		int y;
 	public:
 		// constructors, destructors
 		vect2();
