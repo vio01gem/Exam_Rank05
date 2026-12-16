@@ -24,9 +24,6 @@ int parseMap(FILE *f, t_map *m);
 int	convertFile(char *name);
 int	execute(FILE *f);
 
-
-
-
 int main(int ac, char **av)
 {
 	if (ac == 1)

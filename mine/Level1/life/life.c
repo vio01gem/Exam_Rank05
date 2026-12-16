@@ -69,7 +69,7 @@ int main(int ac, char **av)
 					{
 						if ((xx || yy) && (x + xx) >= 0 && (x + xx) < width &&
 							(y + yy) >= 0 && (y + yy) < height)
-							density += board[y + yy][x + xx];
+							density = density + board[y + yy][x + xx];
 					}
 				}
 				// 7.2 apply rules
